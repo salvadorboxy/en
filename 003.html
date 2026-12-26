@@ -1679,7 +1679,7 @@ style="padding:4px 10px; border-radius:7px; border:1px solid #cbd5e1; background
 🔒 잠금 (Lock)
 </button>
 </div>
-<span id="admin-yt-cue-lock-badge" style="font-size:10.5px; font-weight:800; color:#15803d;">🔓 현재: 활성화 (모든 참여자 클릭 가능)</span>
+<span id="admin-yt-cue-lock-badge" style="font-size:10.5px; font-weight:800; color:#15803d;">🔓 현재: 활성화 (스피커·관리자 재생 가능)</span>
 </div>
 <!-- Daily Speaker PIN & Persistent Admin Auth Status -->
 <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:6px; margin-bottom:9px; padding:8px 10px; border-radius:8px; background:#fdf2f8; border:1.5px solid #f9a8d4;">
@@ -1917,7 +1917,7 @@ style="padding:6px 12px; border-radius:8px; border:none; background:#7e22ce; col
 <button type="button"  onclick="speakLyricsByLang('en-US')" class="tts-btn" style="background:#ecfdf5; color:#065f46; border:1px solid #a7f3d0; border-radius:999px; padding:2px 8px; font-size:11px; font-weight:700; cursor:pointer;">🔊 EN</button>
 <button type="button" data-lang="id" onclick="speakLyricsByLang('id-ID')" class="tts-btn" style="background:#fffbeb; color:#92400e; border:1px solid #fde68a; border-radius:999px; padding:2px 8px; font-size:11px; font-weight:700; cursor:pointer;">🔊 ID</button>
 <button type="button" data-lang="jp" onclick="speakLyricsByLang('ja-JP')" class="tts-btn" style="background:#f0fdfa; color:#115e59; border:1px solid #99f6e4; border-radius:999px; padding:2px 8px; font-size:11px; font-weight:700; cursor:pointer;">🔊 JP</button>
-<button type="button" data-lang="es" onclick="speakLyricsByLang('es-ES')" class="tts-btn" style="background:#fff7ed; color:#9a3412; border:1px solid #fed7aa; border-radius:999px; padding:2px 8px; font-size:11px; font-weight:700; cursor:pointer;">🔊 ES</button>
+
 
 
 <button type="button" onclick="stopAllSpeech()" class="tts-btn" style="background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 8px; font-size:11px; font-weight:700; cursor:pointer;">⏹️ 중지 (Stop)</button>
@@ -1954,7 +1954,7 @@ style="padding:6px 12px; border-radius:8px; border:none; background:#7e22ce; col
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다레모 이나이 토치오 아루이테 와탓타</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Caminé a través de una tierra vacía<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Caminé a través de una tierra vacía" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Caminé a través de una tierra vacía" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="1" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2033,7 +2033,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 테노히라노 요우니 미치오 싯테이타</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Conocía el sendero como la palma de mi mano<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Conocía el sendero como la palma de mi mano" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Conocía el sendero como la palma de mi mano" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="2" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2112,7 +2112,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 아시모토데 다이치오 칸지타</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Sentí la tierra bajo mis pies<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Sentí la tierra bajo mis pies" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Sentí la tierra bajo mis pies" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="3" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2191,7 +2191,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 카와베니 스와루토 코코로가 미타사레탄다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me senté junto al río y me hizo sentir completo<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me senté junto al río y me hizo sentir completo" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me senté junto al río y me hizo sentir completo" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="4" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2270,7 +2270,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 아아, 소보쿠나 모노요, 도코에 잇테시맛타노카?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Oh, cosa simple, ¿a dónde te has ido?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Oh, cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Oh, cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="5" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2349,7 +2349,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠와 오이테이키, 타요레루 나니카가 히츠요난다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy haciendo viejo y necesito algo en qué confiar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="6" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2428,7 +2428,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 이츠 보쿠오 우케이레테 쿠레루노카 오시에테</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Así que dime cuándo me vas a dejar entrar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="7" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2507,7 +2507,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 츠카레하테테, 아타라시쿠 하지메루 바쇼가 히츠요난다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy cansando y necesito un lugar donde empezar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="8" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2586,7 +2586,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 타오레타 키니 데쿠와시타</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me topé con un árbol caído<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me topé con un árbol caído" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me topé con un árbol caído" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="9" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2665,7 +2665,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 소노 에다가 보쿠오 미츠메테이루 키가 시타</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Sentí que sus ramas me estaban mirando<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Sentí que sus ramas me estaban mirando" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Sentí que sus ramas me estaban mirando" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="10" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2744,7 +2744,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 코코와 보쿠타치가 아이시앗테이타 바쇼다로오카?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] ¿Es este el lugar que solíamos amar?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="¿Es este el lugar que solíamos amar?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="¿Es este el lugar que solíamos amar?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="11" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2823,7 +2823,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 코코와 보쿠가 솟토 유메미테키타 바쇼다로오카?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] ¿Es este el lugar con el que he estado soñando?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="¿Es este el lugar con el que he estado soñando?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="¿Es este el lugar con el que he estado soñando?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="12" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2902,7 +2902,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 아아, 소보쿠나 모노요, 도코에 잇테시맛타노카?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Oh, cosa simple, ¿a dónde te has ido?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Oh, cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Oh, cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="13" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -2981,7 +2981,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠와 오이테이키, 타요레루 나니카가 히츠요난다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy haciendo viejo y necesito algo en qué confiar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="14" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3060,7 +3060,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 이츠 보쿠오 우케이레테 쿠레루노카 오시에테</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Así que dime cuándo me vas a dejar entrar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="15" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3139,7 +3139,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 츠카레하테타 보쿠와 하지마리노 바소오 사가시테이룬다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy cansando y necesito un lugar donde empezar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="16" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3218,7 +3218,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 모시 스코시 지칸가 아루나라 잇쇼니 이카나이카이</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Y si tienes un minuto, ¿por qué no vamos<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Y si tienes un minuto, ¿por qué no vamos" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Y si tienes un minuto, ¿por qué no vamos" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="17" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3297,7 +3297,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바소데 카타리아오오요</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A hablar de ello a algún lugar que solo nosotros sepamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A hablar de ello a algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A hablar de ello a algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="18" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3376,7 +3376,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 코레가 스베테노 오와리카모시레나이</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Este podría ser el final de todo<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Este podría ser el final de todo" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Este podría ser el final de todo" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="19" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3455,7 +3455,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 잇쇼니 이카나이카</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Así que por qué no vamos<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Así que por qué no vamos" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Así que por qué no vamos" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="20" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3534,7 +3534,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바소에</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A algún lugar que solo nosotros sepamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="21" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3613,7 +3613,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바소에</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A algún lugar que solo nosotros sepamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="22" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3692,7 +3692,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 아아, 무자키나 아노코로요, 도코에 잇테시맛탄다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Oh cosa simple, ¿a dónde te has ido?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Oh cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Oh cosa simple, ¿a dónde te has ido?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="23" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3771,7 +3771,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠와 토시오톳테, 타요레루 나니카가 히요우난다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy haciendo viejo y necesito algo en qué confiar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy haciendo viejo y necesito algo en qué confiar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="24" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3850,7 +3850,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 이츠 보쿠오 우케이레테쿠레루노카 오시에테요</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Así que dime cuándo me vas a dejar entrar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Así que dime cuándo me vas a dejar entrar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="25" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -3929,7 +3929,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 츠카레하테타 보쿠와 하지마리노 바소오 사가시테이룬다</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Me estoy cansando y necesito un lugar donde empezar<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Me estoy cansando y necesito un lugar donde empezar" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="26" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4008,7 +4008,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 모시 스코시 지칸가 아루나라 잇쇼니 이카나이카이</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Y si tienes un minuto, ¿por qué no vamos<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Y si tienes un minuto, ¿por qué no vamos" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Y si tienes un minuto, ¿por qué no vamos" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="27" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4087,7 +4087,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바소데 카타리아오오요</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A hablar de ello a algún lugar que solo nosotros sepamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A hablar de ello a algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A hablar de ello a algún lugar que solo nosotros sepamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="28" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4166,7 +4166,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 코레가 스베테노 오와리카모시레나이</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Este podría ser el final de todo<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Este podría ser el final de todo" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Este podría ser el final de todo" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="29" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4245,7 +4245,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 잇쇼니 이카나이카</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Así que por qué no vamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Así que por qué no vamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Así que por qué no vamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="30" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4324,7 +4324,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 잇쇼니 이카나이카?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] ¿Así que por qué no vamos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="¿Así que por qué no vamos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="¿Así que por qué no vamos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="31" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4403,7 +4403,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 아-아-아 아-아-아</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Ah-ah-ah Ah-ah-ah<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Ah-ah-ah Ah-ah-ah" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Ah-ah-ah Ah-ah-ah" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="32" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4482,7 +4482,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 코레가 스베테노 오와리 카모시레나이</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] Este podría ser el fin de todo<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="Este podría ser el fin de todo" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="Este podría ser el fin de todo" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="33" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4561,7 +4561,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 다카라 잇쇼니 이코-요</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] ¿Así que por qué no vamos<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="¿Así que por qué no vamos" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="¿Así que por qué no vamos" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="34" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4640,7 +4640,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바쇼에?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A un lugar que solo nosotros sabemos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="35" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4719,7 +4719,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바쇼에?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A un lugar que solo nosotros sabemos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="36" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -4798,7 +4798,7 @@ title="학습 기록 삭제 (Clear Study Notes)">✕</button>
 <div style="font-size:0.84em; color:#0f766e; padding-left:12px; font-weight:600;">↳ 발음 (Pron.) 보쿠타치다케가 시루 바쇼에?</div>
 </div>
 
-<div data-lang="es" style="font-size:0.92em; color:#334155;">[ES] A un lugar que solo nosotros sabemos?<span class="no-print tts-ctrl-group" style="display:inline-flex; flex-wrap:nowrap; align-items:center; gap:3px; margin-left:6px; vertical-align:middle; white-space:nowrap;"><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="speakFromButton(this)" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#eef2ff; color:#1e40af; border:1px solid #c7d2fe; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="스페인어 듣기 (Listen ES) (재생/Play)">🔊▶</button><button type="button" data-tts-text="A un lugar que solo nosotros sabemos?" data-tts-lang="es-ES" onclick="toggleRepeatSpeakFromButton(this)" class="tts-btn tts-repeat-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fef3c7; color:#92400e; border:1px solid #fcd34d; border-radius:999px; padding:2px 6px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="반복 재생 (Repeat)">🔁</button><button type="button" onclick="stopAllSpeech()" class="tts-btn" style="display:inline-flex; align-items:center; justify-content:center; white-space:nowrap; flex-shrink:0; background:#fff1f2; color:#be123c; border:1px solid #fecdd3; border-radius:999px; padding:2px 5px; font-size:10.5px; line-height:1.2; font-weight:700; cursor:pointer;" title="정지 (Stop)">⏹</button></span></div>
+
 
 <div class="lyric-presenter-bar no-print" data-line-no="37" onclick="onLockedPresenterBarClick(event, this)" style="margin-top:6px; padding:5px 8px; border-radius:8px; background:#f8fafc; border:1px solid #cbd5e1; display:flex; flex-wrap:wrap; align-items:center; gap:6px;">
 <span class="presenter-lbl" style="font-size:11.5px; font-weight:800; color:#334155; white-space:nowrap;">🎤 발표자 (Presenter):</span>
@@ -5353,12 +5353,35 @@ let showLineYtCues = true;
 let liveLineYtCueLocked = (function() {
 try { return localStorage.getItem('salvador_line_yt_cue_locked_' + LIVE_SONG_NO) === '1'; } catch (_) { return false; }
 })();
+function isCurrentDeviceSpeakerOrAdminForLineYt() {
+if (typeof isAdminAuthenticatedDevice === 'function' && isAdminAuthenticatedDevice()) return { ok: true, role: 'admin' };
+if (typeof isAdminPanelOpen === 'function' && isAdminPanelOpen()) return { ok: true, role: 'admin' };
+if (typeof liveAdminTestMode !== 'undefined' && liveAdminTestMode) return { ok: true, role: 'admin' };
+if (document.body && document.body.classList.contains('live-admin-verified')) return { ok: true, role: 'admin' };
+const myRole = (typeof liveMyIdentityRole !== 'undefined') ? String(liveMyIdentityRole || '').trim().toLowerCase() : '';
+const myName = (typeof liveMyIdentityName !== 'undefined') ? String(liveMyIdentityName || '').trim() : '';
+if (myRole === 'listener' || (myName && typeof isListenerZoneMember === 'function' && isListenerZoneMember(myName))) {
+return { ok: false, reason: 'listener' };
+}
+if (myRole === 'speaker' && myName) {
+if (typeof getCheckedInSpeakerNamesForSing === 'function') {
+const speakers = getCheckedInSpeakerNamesForSing();
+const myLower = myName.toLowerCase();
+if (speakers.some(s => String(s || '').trim().toLowerCase() === myLower)) {
+return { ok: true, role: 'speaker' };
+}
+} else {
+return { ok: true, role: 'speaker' };
+}
+}
+return { ok: false, reason: 'unverified' };
+}
 function applyLineYtCueLockUI() {
 const badge = document.getElementById('admin-yt-cue-lock-badge');
 const uBtn = document.getElementById('btn-admin-yt-cue-unlock');
 const lBtn = document.getElementById('btn-admin-yt-cue-lock');
 if (badge) {
-badge.textContent = liveLineYtCueLocked ? '🔒 현재: 잠금됨 (버튼 표시 · 클릭 제한)' : '🔓 현재: 활성화 (모든 참여자 클릭 가능)';
+badge.textContent = liveLineYtCueLocked ? '🔒 현재: 잠금됨 (관리자만 재생 가능)' : '🔓 현재: 활성화 (스피커·관리자 재생 가능)';
 badge.style.color = liveLineYtCueLocked ? '#be123c' : '#15803d';
 }
 if (uBtn) {
@@ -5394,9 +5417,40 @@ showLineYtCues = (typeof forceVal === 'boolean') ? forceVal : !showLineYtCues;
 applyLineYtCuesVisibility();
 }
 function playLineYoutubeAt(btn, sec, lineNo) {
-if (liveLineYtCueLocked && !document.body.classList.contains('live-admin-verified')) {
-alert('🔒 현재 관리자가 행별 YouTube 구간재생 기능을 잠금 설정했습니다.
-(Per-line YouTube playback is currently locked by Admin.)');
+const perm = isCurrentDeviceSpeakerOrAdminForLineYt();
+const isAdmin = perm.ok && perm.role === 'admin';
+if (liveLineYtCueLocked && !isAdmin) {
+if (typeof showPrettyNoticeModal === 'function') {
+showPrettyNoticeModal({
+icon: '🔒',
+title: '행별 YT 구간재생 잠금 (Locked by Admin)',
+body: '현재 관리자가 행별 YouTube 구간재생 기능을 잠금 설정했습니다.\n맨 상단의 [▶ 학습곡 YouTube 듣기]는 누구나 자유롭게 재생할 수 있습니다.',
+sub: 'Per-line YouTube playback is currently locked by Admin. Top YouTube links remain available for everyone.'
+});
+} else {
+alert('🔒 현재 관리자가 행별 YouTube 구간재생 기능을 잠금 설정했습니다.\n(Per-line YouTube playback is currently locked by Admin.)');
+}
+return;
+}
+if (!perm.ok) {
+if (perm.reason === 'listener') {
+if (typeof showPrettyNoticeModal === 'function') {
+showPrettyNoticeModal({
+icon: '🎤',
+title: '스피커 전용 기능 (Speakers Only)',
+body: '행별 YouTube 구간재생은 출석한 스피커(및 관리자)만 재생할 수 있습니다.\n맨 상단의 [▶ 학습곡 YouTube 듣기] 버튼은 누구나 자유롭게 재생 가능합니다.',
+sub: 'Per-line YouTube playback is for Speakers & Admin only. Top YouTube links are open to everyone.'
+});
+} else {
+alert('🎤 행별 YouTube 구간재생은 스피커(및 관리자)만 재생할 수 있습니다.\n맨 상단 YouTube 링크는 모두 재생 가능합니다.');
+}
+return;
+}
+if (typeof showSpeakerPinRequiredModal === 'function') {
+showSpeakerPinRequiredModal('line_yt', lineNo, 'unverified');
+} else {
+alert('🎤 행별 YouTube 구간재생은 출석 체크(또는 PIN 인증)된 스피커만 사용할 수 있습니다.\n맨 상단 YouTube 링크는 누구나 재생 가능합니다.');
+}
 return;
 }
 const s = parseInt(sec, 10) || 0;
@@ -5411,8 +5465,12 @@ window.open(LIVE_YT_MAIN_URL + sep + 't=' + s, '_blank', 'noopener');
 }
 return;
 }
+if (typeof _ensureLiveYtAutoBypassListener === 'function') _ensureLiveYtAutoBypassListener();
+if (typeof _liveYtEmbedState !== 'undefined') {
+_liveYtEmbedState = { vid: vid, isOrig: false, isStandard: true, autoBypassed: false };
+}
 if (titleEl) titleEl.textContent = '▶ 행별 YouTube 구간 재생 (Line #' + lineNo + ' · ' + Math.floor(s/60) + ':' + String(s%60).padStart(2,'0') + ')';
-wrap.innerHTML = '<iframe id="yt-bypass-iframe" src="https://www.youtube.com/embed/' + vid + '?start=' + s + '&autoplay=1&rel=0&modestbranding=1&playsinline=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>';
+wrap.innerHTML = '<iframe id="yt-bypass-iframe" src="https://www.youtube.com/embed/' + vid + '?start=' + s + '&autoplay=1&rel=0&modestbranding=1&playsinline=1&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>';
 panel.style.display = 'block';
 panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
@@ -6288,8 +6346,8 @@ const LIVE_MEMBERS_META = [{"name":"Olyvia","type":"regular","firstDate":"2026-1
 let liveRankPeriod = "ALL";
 let liveRankShowAll = false;
 const LIVE_SONG_TITLE = "Somewhere Only We Know";
-const LIVE_ADMIN_PW_SALT = "sal_003_zv1u7bdm";
-const LIVE_ADMIN_PW_HASH = "3d93ee7733de3cb028edfc52385a701e723eafdc572d27e7ebbf7bbb7e576337";
+const LIVE_ADMIN_PW_SALT = "sal_003_1mwft7y3";
+const LIVE_ADMIN_PW_HASH = "e0ad76b6d6eb2abed2d7a5b12832b25b0aabd79b7a75e8140d74d441d1ac6bb6";
 const LIVE_ADMIN_GLOBAL_SALT = "salvador_global_admin_v1";
 const LIVE_ADMIN_GLOBAL_HASH = "0b0431afde66db0fcf2487d21788ce98a43d6ca9573adb958d772c4ec5dca54f";
 const LIVE_ADMIN_AUTH_STORAGE_KEY = 'salvador_admin_verified_hash_v1';
@@ -6845,7 +6903,36 @@ navigator.clipboard.writeText(text).then(showDone).catch(fallbackCopy);
 fallbackCopy();
 }
 }
+let _liveYtEmbedState = { vid: "", isOrig: false, isStandard: false, autoBypassed: false };
+let _liveYtMsgBound = false;
+function _ensureLiveYtAutoBypassListener() {
+if (_liveYtMsgBound) return;
+_liveYtMsgBound = true;
+window.addEventListener("message", function (ev) {
+if (!ev || !ev.origin || !/youtube(-nocookie)?.com$/i.test(ev.origin)) return;
+let data = ev.data;
+if (typeof data === "string") {
+try { data = JSON.parse(data); } catch (_) { return; }
+}
+if (!data || data.event !== "onError") return;
+if (_liveYtEmbedState.isStandard && !_liveYtEmbedState.autoBypassed && _liveYtEmbedState.vid) {
+_liveYtEmbedState.autoBypassed = true;
+_liveYtEmbedState.isStandard = false;
+const wrap = document.getElementById("yt-bypass-frame-wrap");
+const titleEl = document.getElementById("yt-bypass-title");
+if (titleEl) {
+titleEl.textContent = _liveYtEmbedState.isOrig
+? "🌐 원곡 자동 우회 재생 적용됨 (Auto Bypass)"
+: "🌐 학습곡 자동 우회 재생 적용됨 (Auto Region-Bypass)";
+}
+if (wrap) {
+wrap.innerHTML = '<iframe id="yt-bypass-iframe" src="https://www.youtube-nocookie.com/embed/' + _liveYtEmbedState.vid + '?rel=0&modestbranding=1&playsinline=1&autoplay=1&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>';
+}
+}
+});
+}
 function toggleOverseasYtBypass(kind) {
+_ensureLiveYtAutoBypassListener();
 const panel = document.getElementById("yt-overseas-bypass-panel");
 const wrap = document.getElementById("yt-bypass-frame-wrap");
 const titleEl = document.getElementById("yt-bypass-title");
@@ -6854,6 +6941,7 @@ if (!panel || !wrap) return;
 if (!kind && panel.style.display === "block") {
 panel.style.display = "none";
 wrap.innerHTML = "";
+_liveYtEmbedState = { vid: "", isOrig: false, isStandard: false, autoBypassed: false };
 return;
 }
 const isOrig = (kind === "orig" || kind === "orig_std");
@@ -6861,9 +6949,10 @@ const isStandardEmbed = (kind === "main_std" || kind === "orig_std");
 const targetUrl = (isOrig && LIVE_YT_ORIG_URL) ? LIVE_YT_ORIG_URL : LIVE_YT_MAIN_URL;
 const vid = extractYouTubeId(targetUrl);
 _ytBypassCurrentQuery = (isOrig ? (LIVE_YT_ORIG_QUERY || LIVE_YT_MAIN_QUERY) : (LIVE_YT_MAIN_QUERY || LIVE_YT_ORIG_QUERY));
+_liveYtEmbedState = { vid: vid || "", isOrig: isOrig, isStandard: isStandardEmbed, autoBypassed: false };
 if (titleEl) {
 if (isStandardEmbed) {
-titleEl.textContent = isOrig ? "🎼 원곡 화면내 재생 (Original · In-Page)" : "▶ 학습곡 화면내 재생 (Study Song · In-Page)";
+titleEl.textContent = isOrig ? "🎼 원곡 화면내 재생 (실패 시 자동 우회)" : "▶ 학습곡 화면내 재생 (실패 시 자동 우회)";
 } else {
 titleEl.textContent = isOrig ? "🌐 원곡 우회 재생 (Original Bypass)" : "🌐 해외 우회 재생 (Region-Bypass)";
 }
@@ -6871,7 +6960,21 @@ titleEl.textContent = isOrig ? "🌐 원곡 우회 재생 (Original Bypass)" : "
 if (searchEl) searchEl.href = "https://www.youtube.com/results?search_query=" + encodeURIComponent(_ytBypassCurrentQuery);
 if (vid) {
 const host = isStandardEmbed ? "https://www.youtube.com/embed/" : "https://www.youtube-nocookie.com/embed/";
-wrap.innerHTML = '<iframe id="yt-bypass-iframe" src="' + host + vid + '?rel=0&modestbranding=1&playsinline=1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>';
+wrap.innerHTML = '<iframe id="yt-bypass-iframe" src="' + host + vid + '?rel=0&modestbranding=1&playsinline=1&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"></iframe>';
+const ifr = document.getElementById("yt-bypass-iframe");
+if (ifr && isStandardEmbed) {
+ifr.addEventListener("load", function () {
+try {
+ifr.contentWindow.postMessage(JSON.stringify({ event: "listening", id: 1, channel: "widget" }), "*");
+ifr.contentWindow.postMessage(JSON.stringify({ event: "command", func: "addEventListener", args: ["onError"] }), "*");
+} catch (_) {}
+});
+ifr.addEventListener("error", function () {
+if (_liveYtEmbedState.isStandard && !_liveYtEmbedState.autoBypassed) {
+toggleOverseasYtBypass(isOrig ? "orig" : "main");
+}
+});
+}
 } else {
 wrap.innerHTML = '<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:16px;text-align:center;color:#e2e8f0;font-size:12.5px;">영상 ID를 인식하지 못했습니다. 위 [🔍 제목 검색 (Search Title)]를 눌러 시청하세요.</div>';
 }
